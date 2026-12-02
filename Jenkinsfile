@@ -13,8 +13,8 @@ stages {
 stage('Checkout') {
 steps {
 git branch: 'main',
-url:'https://github.com/Vaishnavi-g-m-coder/p115.git'
-}
+url:'https://github.com/Vaishnavi-g-m-coder/prac5.git'
+   }
 }
 
 stage('Build Application') {
